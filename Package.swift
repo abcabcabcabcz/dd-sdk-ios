@@ -308,3 +308,5 @@ if ProcessInfo.processInfo.environment["DD_TEST_UTILITIES_ENABLED"] != nil {
         )
     )
 }
+.package(url: "https://github.com/Datadog/dd-sdk-ios.git",
+.upToNextMajor(from: "3.0.0"))
